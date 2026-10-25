@@ -98,3 +98,8 @@ RTX 5060 使用 CUDA 12.8 版 PyTorch。若网络使大文件下载反复截断�
 从 [比赛 Data 页面](https://www.kaggle.com/competitions/name-that-llm/data) 获取授权文件，放在 `data/train.csv`、`data/test.csv`（也支持同名 parquet）。也可以配置 Kaggle 官方 API 凭据后运行 `run.ps1 download`。此后 `run.ps1 train` 将优先使用官方数据，并生成 `outputs/submission.parquet` 和 CSV 预览，保留测试 ID 和行顺序。
 
 这是代码比赛，正式评分需要在 Kaggle Notebook 的隐藏测试集重跑中生成 `submission.parquet`；本地示例 test 的预测不等于正式提交。参考 [官方介绍](https://www.kaggle.com/competitions/name-that-llm/overview/description) 和 [Martyna Plomecka 的教程](https://www.kaggle.com/code/martynaplomecka/starter-notebook-for-name-that-llm-competition)。
+
+## Original project introduction
+
+# name_that_llm
+Ask different language models the same question, and no two answers read quite the same. Even in a single short paragraph, every model leaves subtle clues in its word choice, tone, and sentence structure.We will sharpen methods for AI provenance and benchmark auditing.
