@@ -1,0 +1,31 @@
+# Local Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# IDE settings
+.idea/
+
+# Local data and generated outputs
+data/
+outputs/
+models/
+checkpoints/
+*.csv
+*.tsv
+*.parquet
+*.zip
+*.pt
+*.pth
+*.safetensors
+*.joblib
+*.pkl
+
+# Credentials and machine-specific configuration
+.env
+.env.*
+!.env.example
+kaggle.json
+codex-proxy-env-backup.json
