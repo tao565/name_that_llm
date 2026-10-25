@@ -1,0 +1,23 @@
+[
+  {
+    "candidate": "public_cpu",
+    "backend": "cpu",
+    "mean_balanced_accuracy": 0.2980213793812314,
+    "std_balanced_accuracy": 0.01098723968350902,
+    "elapsed_seconds": 154.61
+  },
+  {
+    "candidate": "public_svm",
+    "backend": "svm",
+    "mean_balanced_accuracy": 0.2782608695652174,
+    "std_balanced_accuracy": 0.003204468396478643,
+    "elapsed_seconds": 105.18
+  },
+  {
+    "candidate": "public_cuda",
+    "backend": "cuda",
+    "mean_balanced_accuracy": 0.3006732449378148,
+    "std_balanced_accuracy": 0.00674311179461299,
+    "elapsed_seconds": 190.66
+  }
+]

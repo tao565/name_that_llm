@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "selected": "public_cuda",
+  "rows": 4158,
+  "classes": 18,
+  "oof_metrics_recomputed": true,
+  "prompt_groups_disjoint": true,
+  "api_prediction_and_input_validation": true,
+  "example_latency_ms": 16.76,
+  "balanced_accuracy": 0.30062530062530063
+}
